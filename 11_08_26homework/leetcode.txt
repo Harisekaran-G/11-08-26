@@ -1,0 +1,2 @@
+https://leetcode.com/problems/find-the-encrypted-string/description/
+https://leetcode.com/problems/first-unique-character-in-a-string/description/
